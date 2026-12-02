@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: boxshift
+Version: 0.1.0
+Summary: Zero-dependency streaming computer vision annotation converter & visualizer
+License: MIT
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Provides-Extra: parquet
+Requires-Dist: pyarrow>=14.0.0; extra == "parquet"
+Provides-Extra: image
+Requires-Dist: Pillow>=10.0.0; extra == "image"
+Provides-Extra: all
+Requires-Dist: pyarrow>=14.0.0; extra == "all"
+Requires-Dist: Pillow>=10.0.0; extra == "all"

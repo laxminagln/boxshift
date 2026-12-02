@@ -1,0 +1,10 @@
+
+[all]
+pyarrow>=14.0.0
+Pillow>=10.0.0
+
+[image]
+Pillow>=10.0.0
+
+[parquet]
+pyarrow>=14.0.0

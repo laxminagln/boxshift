@@ -1,0 +1,2 @@
+[console_scripts]
+boxshift = boxshift.cli:main
